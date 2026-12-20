@@ -1,0 +1,14 @@
+package com.ltb.dscatalog2.resources;
+
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+/*import com.ltb.dscatalog.dto.CategoryDTO;
+import com.ltb.dscatalog.services.CategoryService;*/
+
+@RestController
+@RequestMapping(value = "/categories")
+public class CategoryResource {
+
+}

@@ -3,6 +3,7 @@
 	<section name="MavenProjectImportWizardPage">
 		<list key="rootDirectory">
 			<item value="C:\Trabalho\Cursos\dscatalog2"/>
+			<item value="C:\Trabalho\Cursos\dscatalog"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
