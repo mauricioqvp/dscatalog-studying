@@ -1,6 +1,7 @@
 package com.ltb.dscatalog2.services;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.stream.Collectors;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -13,6 +14,7 @@ import com.ltb.dscatalog.services.exceptions.DatabaseException;
 import com.ltb.dscatalog.services.exceptions.ResourceNotFoundException;*/
 import com.ltb.dscatalog2.entities.Category;
 import com.ltb.dscatalog2.repositories.CategoryRepository;
+import com.ltb.dscatalog2.services.exceptions.EntityNotFoundException;
 
 @Service
 public class CategoryService {
@@ -39,13 +41,13 @@ public class CategoryService {
 //		return list.map(x -> new CategoryDTO(x));
 //	}
 
-/*	@Transactional(readOnly = true)
+	@Transactional(readOnly = true)
 	public CategoryDTO findById(Long id) {
 		Optional<Category> obj = repository.findById(id);
-		Category entity = obj.orElseThrow(() -> new ResourceNotFoundException("Entidade nao encontrada."));
+		Category entity = obj.orElseThrow(() -> new EntityNotFoundException("Entidade nao encontrada."));
 		return new CategoryDTO(entity);
 	}
-*/
+
 /*	@Transactional
 	public CategoryDTO insert(CategoryDTO dto) {
 		Category entity = new Category();
